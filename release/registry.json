@@ -18,6 +18,15 @@
       "commit_message": "v2 định nghĩa rõ P1/P2/P3 và điều kiện escalate để sửa priority yếu ở v1",
       "created_at": "2026-12-12T16:32:33+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:5e6bcb62ec1c65ec",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-pro",
+      "commit_message": "Nâng model để tăng chất lượng phân loại",
+      "created_at": "2026-12-12T16:35:39+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T16:32:41+00:00",
       "reason": "promoted (rel-ead7c0a0d4)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:35:46+00:00",
+      "reason": "override-promoted (rel-735c902a81)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:35:52+00:00",
+      "reason": "rollback: v3 vượt giới hạn cost và latency, quay về v2 (INC-2601)"
     }
   ]
 }
